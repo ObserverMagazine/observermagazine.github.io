@@ -1,19 +1,19 @@
-kushal@fedora:~/src/ts/learnsignal.github.io$ cd /home/kushal/src/dotnet/observermagazine.github.io/; time dotnet format; time dotnet restore; dotnet run --project tools/ObserverMagazine.ContentProcessor -- --content-dir content/blog --output-dir src/ObserverMagazine.Web/wwwroot; time dotnet test; time dotnet list package; time dotnet list package --outdated; time bash export.sh;
+kushal@fedora:~/src/dotnet/observermagazine.github.io$ cd /home/kushal/src/dotnet/observermagazine.github.io/; time dotnet format; time dotnet restore; dotnet run --project tools/ObserverMagazine.ContentProcessor -- --content-dir content/blog --output-dir src/ObserverMagazine.Web/wwwroot; time dotnet test; time dotnet list package; time dotnet list package --outdated; time bash export.sh;
 
-real	0m6.065s
-user	0m8.517s
-sys	0m0.639s
+real	0m5.230s
+user	0m8.663s
+sys	0m0.659s
 Restore complete (0.1s)
 
-Build succeeded in 0.2s
+Build succeeded in 0.1s
 
-real	0m0.291s
-user	0m0.095s
-sys	0m0.035s
+real	0m0.222s
+user	0m0.088s
+sys	0m0.038s
 Content directory: content/blog
 Output directory:  src/ObserverMagazine.Web/wwwroot
 Authors directory: content/authors
-Publish before:    2026-12-18 23:22:28 UTC
+Publish before:    2026-12-18 23:23:06 UTC
 Found 3 author profile(s)
   Loaded author: observer-team (Observer Team)
   Loaded author: kushal (kushal)
@@ -113,22 +113,22 @@ Wrote RSS feed: src/ObserverMagazine.Web/wwwroot/feed.xml
 Content processing complete.
 Running tests from tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64)
 Running tests from tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64)
-tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓17/x0/↓0] (700ms)
-tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓77/x0/↓0] (883ms)
+tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓17/x0/↓0] (645ms)
+tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓77/x0/↓0] (843ms)
 
 Test run summary: Passed!
-  tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓77/x0/↓0] (883ms)
-  tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓17/x0/↓0] (700ms)
+  tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓77/x0/↓0] (843ms)
+  tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓17/x0/↓0] (645ms)
 
   total: 94
   failed: 0
   succeeded: 94
   skipped: 0
-  duration: 1s 074ms
+  duration: 1s 010ms
 
-real	0m5.181s
-user	0m3.145s
-sys	0m0.356s
+real	0m3.093s
+user	0m2.796s
+sys	0m0.370s
 Restore complete (0.1s)
 
 Build succeeded in 0.1s
@@ -164,9 +164,9 @@ Project 'ObserverMagazine.ContentProcessor' has the following package references
 
 (A) : Auto-referenced package.
 
-real	0m1.168s
-user	0m0.930s
-sys	0m0.236s
+real	0m1.097s
+user	0m0.863s
+sys	0m0.232s
 Restore complete (0.1s)
 
 Build succeeded in 0.1s
@@ -199,16 +199,16 @@ Project `ObserverMagazine.ContentProcessor` has the following updates to its pac
    > YamlDotNet           18.1.0      18.1.0     18.1.1
 
 
-real	0m1.472s
-user	0m1.212s
-sys	0m0.259s
+real	0m1.232s
+user	0m1.029s
+sys	0m0.232s
 Export complete: docs/llm/dump.txt
   Total files: 127
   Blog posts (front matter only): 44
   Full content files: 81
   Binary files skipped: 2
 
-real	0m0.114s
-user	0m0.047s
-sys	0m0.056s
+real	0m0.113s
+user	0m0.048s
+sys	0m0.057s
 kushal@fedora:~/src/dotnet/observermagazine.github.io$ 
