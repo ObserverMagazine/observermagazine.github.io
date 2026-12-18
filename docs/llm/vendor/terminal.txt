@@ -1,19 +1,19 @@
 kushal@fedora:~/src/dotnet/observermagazine.github.io$ cd /home/kushal/src/dotnet/observermagazine.github.io/; time dotnet format; time dotnet restore; dotnet run --project tools/ObserverMagazine.ContentProcessor -- --content-dir content/blog --output-dir src/ObserverMagazine.Web/wwwroot; time dotnet test; time dotnet list package; time dotnet list package --outdated; time bash export.sh;
 
-real	0m5.230s
-user	0m8.663s
-sys	0m0.659s
+real	0m5.790s
+user	0m8.852s
+sys	0m0.604s
 Restore complete (0.1s)
 
 Build succeeded in 0.1s
 
-real	0m0.222s
-user	0m0.088s
-sys	0m0.038s
+real	0m0.223s
+user	0m0.094s
+sys	0m0.037s
 Content directory: content/blog
 Output directory:  src/ObserverMagazine.Web/wwwroot
 Authors directory: content/authors
-Publish before:    2026-12-18 23:23:06 UTC
+Publish before:    2026-12-18 23:25:12 UTC
 Found 3 author profile(s)
   Loaded author: observer-team (Observer Team)
   Loaded author: kushal (kushal)
@@ -111,24 +111,24 @@ Processing: 2026-04-24-clojure-beginners-guide.md
 Wrote posts index: src/ObserverMagazine.Web/wwwroot/blog-data/posts-index.json (42 posts, 1 drafts skipped, 1 future posts skipped)
 Wrote RSS feed: src/ObserverMagazine.Web/wwwroot/feed.xml
 Content processing complete.
-Running tests from tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64)
 Running tests from tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64)
-tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓17/x0/↓0] (645ms)
-tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓77/x0/↓0] (843ms)
+Running tests from tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64)
+tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓17/x0/↓0] (674ms)
+tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓77/x0/↓0] (884ms)
 
 Test run summary: Passed!
-  tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓77/x0/↓0] (843ms)
-  tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓17/x0/↓0] (645ms)
+  tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓17/x0/↓0] (674ms)
+  tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓77/x0/↓0] (884ms)
 
   total: 94
   failed: 0
   succeeded: 94
   skipped: 0
-  duration: 1s 010ms
+  duration: 1s 057ms
 
-real	0m3.093s
-user	0m2.796s
-sys	0m0.370s
+real	0m2.936s
+user	0m2.786s
+sys	0m0.347s
 Restore complete (0.1s)
 
 Build succeeded in 0.1s
@@ -136,10 +136,10 @@ Project 'ObserverMagazine.Web' has the following package references
    [net11.0]: 
    Top-level Package                                     Requested    Resolved
    > Microsoft.AspNetCore.App.Internal.Assets      (A)   [11.0.0, )   11.0.0  
-   > Microsoft.AspNetCore.Components.Gateway             11.0.0       11.0.0  
-   > Microsoft.AspNetCore.Components.WebAssembly         11.0.0       11.0.0  
-   > Microsoft.Extensions.Http                           11.0.0       11.0.0  
-   > Microsoft.Extensions.Logging.Configuration          11.0.0       11.0.0  
+   > Microsoft.AspNetCore.Components.Gateway             11.0.1       11.0.1  
+   > Microsoft.AspNetCore.Components.WebAssembly         11.0.1       11.0.1  
+   > Microsoft.Extensions.Http                           11.0.1       11.0.1  
+   > Microsoft.Extensions.Logging.Configuration          11.0.1       11.0.1  
    > Microsoft.NET.ILLink.Tasks                    (A)   [11.0.0, )   11.0.0  
    > Microsoft.NET.Sdk.WebAssembly.Pack            (A)   [11.0.1, )   11.0.1  
 
@@ -147,26 +147,26 @@ Project 'ObserverMagazine.Integration.Tests' has the following package reference
    [net11.0]: 
    Top-level Package      Requested   Resolved
    > Markdig              1.6.0       1.6.0   
-   > xunit.v3             4.0.3       4.0.3   
-   > YamlDotNet           18.1.0      18.1.0  
+   > xunit.v3             4.0.4       4.0.4   
+   > YamlDotNet           18.1.1      18.1.1  
 
 Project 'ObserverMagazine.Web.Tests' has the following package references
    [net11.0]: 
    Top-level Package      Requested   Resolved
    > bunit                2.15.2      2.15.2  
-   > xunit.v3             4.0.3       4.0.3   
+   > xunit.v3             4.0.4       4.0.4   
 
 Project 'ObserverMagazine.ContentProcessor' has the following package references
    [net11.0]: 
    Top-level Package      Requested   Resolved
    > Markdig              1.6.0       1.6.0   
-   > YamlDotNet           18.1.0      18.1.0  
+   > YamlDotNet           18.1.1      18.1.1  
 
 (A) : Auto-referenced package.
 
-real	0m1.097s
-user	0m0.863s
-sys	0m0.232s
+real	0m1.050s
+user	0m0.852s
+sys	0m0.230s
 Restore complete (0.1s)
 
 Build succeeded in 0.1s
@@ -174,41 +174,21 @@ Build succeeded in 0.1s
 The following sources were used:
    https://api.nuget.org/v3/index.json
 
-Project `ObserverMagazine.Web` has the following updates to its packages
-   [net11.0]: 
-   Top-level Package                                  Requested   Resolved   Latest
-   > Microsoft.AspNetCore.Components.Gateway          11.0.0      11.0.0     11.0.1
-   > Microsoft.AspNetCore.Components.WebAssembly      11.0.0      11.0.0     11.0.1
-   > Microsoft.Extensions.Http                        11.0.0      11.0.0     11.0.1
-   > Microsoft.Extensions.Logging.Configuration       11.0.0      11.0.0     11.0.1
+The given project `ObserverMagazine.Web` has no updates given the current sources.
+The given project `ObserverMagazine.Integration.Tests` has no updates given the current sources.
+The given project `ObserverMagazine.Web.Tests` has no updates given the current sources.
+The given project `ObserverMagazine.ContentProcessor` has no updates given the current sources.
 
-Project `ObserverMagazine.Integration.Tests` has the following updates to its packages
-   [net11.0]: 
-   Top-level Package      Requested   Resolved   Latest
-   > xunit.v3             4.0.3       4.0.3      4.0.4 
-   > YamlDotNet           18.1.0      18.1.0     18.1.1
-
-Project `ObserverMagazine.Web.Tests` has the following updates to its packages
-   [net11.0]: 
-   Top-level Package      Requested   Resolved   Latest
-   > xunit.v3             4.0.3       4.0.3      4.0.4 
-
-Project `ObserverMagazine.ContentProcessor` has the following updates to its packages
-   [net11.0]: 
-   Top-level Package      Requested   Resolved   Latest
-   > YamlDotNet           18.1.0      18.1.0     18.1.1
-
-
-real	0m1.232s
+real	0m1.221s
 user	0m1.029s
-sys	0m0.232s
+sys	0m0.249s
 Export complete: docs/llm/dump.txt
   Total files: 127
   Blog posts (front matter only): 44
   Full content files: 81
   Binary files skipped: 2
 
-real	0m0.113s
-user	0m0.048s
-sys	0m0.057s
+real	0m0.110s
+user	0m0.050s
+sys	0m0.052s
 kushal@fedora:~/src/dotnet/observermagazine.github.io$ 
