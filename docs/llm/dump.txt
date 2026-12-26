@@ -1,6 +1,6 @@
 ===============================================================================
 PROJECT EXPORT: observermagazine.github.io
-DATE: 2026-12-26 02:22:03 UTC
+DATE: 2026-12-26 02:31:19 UTC
 ===============================================================================
 
 ===============================================================================
@@ -1113,8 +1113,8 @@ FILE: Directory.Packages.props
     <MicrosoftAspNetCoreVersion>11.0.1</MicrosoftAspNetCoreVersion>
     <MicrosoftExtensionsVersion>11.0.1</MicrosoftExtensionsVersion>
     <XunitVersion>4.0.4</XunitVersion>
-    <MarkdigVersion>1.6.0</MarkdigVersion>
-    <YamlDotNetVersion>18.1.1</YamlDotNetVersion>
+    <MarkdigVersion>1.8.0</MarkdigVersion>
+    <YamlDotNetVersion>18.1.2</YamlDotNetVersion>
     <BunitVersion>2.15.2</BunitVersion>
   </PropertyGroup>
 
