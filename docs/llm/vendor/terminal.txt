@@ -1,19 +1,19 @@
-kushal@fedora:~/src/dotnet/observermagazine.github.io$ cd /home/kushal/src/dotnet/observermagazine.github.io/; time dotnet format; time dotnet restore; dotnet run --project tools/ObserverMagazine.ContentProcessor -- --content-dir content/blog --output-dir src/ObserverMagazine.Web/wwwroot; time dotnet test; time dotnet list package; time dotnet list package --outdated; time bash export.sh;
+kushal@fedora:~/src/kotlin/state-quiz$ cd /home/kushal/src/dotnet/observermagazine.github.io/; time dotnet format; time dotnet restore; dotnet run --project tools/ObserverMagazine.ContentProcessor -- --content-dir content/blog --output-dir src/ObserverMagazine.Web/wwwroot; time dotnet test; time dotnet list package; time dotnet list package --outdated; time bash export.sh;
 
-real	0m5.790s
-user	0m8.852s
-sys	0m0.604s
-Restore complete (0.1s)
+real	0m6.837s
+user	0m9.440s
+sys	0m0.780s
+Restore complete (0.2s)
 
-Build succeeded in 0.1s
+Build succeeded in 0.2s
 
-real	0m0.223s
-user	0m0.094s
-sys	0m0.037s
+real	0m0.319s
+user	0m0.109s
+sys	0m0.028s
 Content directory: content/blog
 Output directory:  src/ObserverMagazine.Web/wwwroot
 Authors directory: content/authors
-Publish before:    2026-12-18 23:25:12 UTC
+Publish before:    2026-12-26 02:21:53 UTC
 Found 3 author profile(s)
   Loaded author: observer-team (Observer Team)
   Loaded author: kushal (kushal)
@@ -33,7 +33,7 @@ Processing: 2026-03-21-aspnet-lifecycle-deep-dive.md
 Processing: 2099-01-01-draft-template.md
   SKIPPED: Draft post 'Your Post Title Here'
 Processing: 2027-01-01-happy-new-year-2027.md
-  SKIPPED: Future post 'Happy New Year 2027: A Look Back and a Look Ahead' (date: 2027-01-01, publish-before: 2026-12-18)
+  SKIPPED: Future post 'Happy New Year 2027: A Look Back and a Look Ahead' (date: 2027-01-01, publish-before: 2026-12-26)
 Processing: 2026-03-22-good-morning.md
   Wrote: src/ObserverMagazine.Web/wwwroot/blog-data/good-morning.html (~1 min read)
 Processing: 2026-03-22-the-year-2025-in-review.md
@@ -113,22 +113,22 @@ Wrote RSS feed: src/ObserverMagazine.Web/wwwroot/feed.xml
 Content processing complete.
 Running tests from tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64)
 Running tests from tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64)
-tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓17/x0/↓0] (674ms)
-tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓77/x0/↓0] (884ms)
+tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓17/x0/↓0] (743ms)
+tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓77/x0/↓0] (987ms)
 
 Test run summary: Passed!
-  tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓17/x0/↓0] (674ms)
-  tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓77/x0/↓0] (884ms)
+  tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓17/x0/↓0] (743ms)
+  tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓77/x0/↓0] (987ms)
 
   total: 94
   failed: 0
   succeeded: 94
   skipped: 0
-  duration: 1s 057ms
+  duration: 1s 189ms
 
-real	0m2.936s
-user	0m2.786s
-sys	0m0.347s
+real	0m5.697s
+user	0m3.653s
+sys	0m0.460s
 Restore complete (0.1s)
 
 Build succeeded in 0.1s
@@ -164,9 +164,9 @@ Project 'ObserverMagazine.ContentProcessor' has the following package references
 
 (A) : Auto-referenced package.
 
-real	0m1.050s
-user	0m0.852s
-sys	0m0.230s
+real	0m1.316s
+user	0m1.041s
+sys	0m0.274s
 Restore complete (0.1s)
 
 Build succeeded in 0.1s
@@ -175,20 +175,30 @@ The following sources were used:
    https://api.nuget.org/v3/index.json
 
 The given project `ObserverMagazine.Web` has no updates given the current sources.
-The given project `ObserverMagazine.Integration.Tests` has no updates given the current sources.
-The given project `ObserverMagazine.Web.Tests` has no updates given the current sources.
-The given project `ObserverMagazine.ContentProcessor` has no updates given the current sources.
+Project `ObserverMagazine.Integration.Tests` has the following updates to its packages
+   [net11.0]: 
+   Top-level Package      Requested   Resolved   Latest
+   > Markdig              1.6.0       1.6.0      1.8.0 
+   > YamlDotNet           18.1.1      18.1.1     18.1.2
 
-real	0m1.221s
-user	0m1.029s
-sys	0m0.249s
+The given project `ObserverMagazine.Web.Tests` has no updates given the current sources.
+Project `ObserverMagazine.ContentProcessor` has the following updates to its packages
+   [net11.0]: 
+   Top-level Package      Requested   Resolved   Latest
+   > Markdig              1.6.0       1.6.0      1.8.0 
+   > YamlDotNet           18.1.1      18.1.1     18.1.2
+
+
+real	0m2.637s
+user	0m1.874s
+sys	0m0.383s
 Export complete: docs/llm/dump.txt
   Total files: 127
   Blog posts (front matter only): 44
   Full content files: 81
   Binary files skipped: 2
 
-real	0m0.110s
-user	0m0.050s
+real	0m0.121s
+user	0m0.060s
 sys	0m0.052s
 kushal@fedora:~/src/dotnet/observermagazine.github.io$ 
